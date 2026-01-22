@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "820258389456",
+    "project_id": "datingchat-5db83",
+    "storage_bucket": "datingchat-5db83.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:820258389456:android:4fe7552f802db3b6e10dd5",
+        "android_client_info": {
+          "package_name": "com.example.dating_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFgDpbhCm3y5FoteWI2KrXcBQqYup0kRM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
